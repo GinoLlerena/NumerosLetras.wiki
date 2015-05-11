@@ -22,9 +22,9 @@ Crear la siguiente estructura de directorio en wwwroot:
 |--[WebApp.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/webApp.js)<br/>
 |--[clientRoute.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/clientRoute.js)<br/>
 |--+home <br/>
-...|--+controllers<br/>
-......|--+[homeController.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/controllers/homeController.js)<br/>
-...|--+html<br/>
-......|--+[home.html](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/html/home.html)<br/>
-...|--+service<br/>
-......|--+[homeService.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/service/homeService.js)<br/>
+....|--+controllers<br/>
+.......|--+[homeController.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/controllers/homeController.js)<br/>
+....|--+html<br/>
+.......|--+[home.html](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/html/home.html)<br/>
+....|--+service<br/>
+.......|--+[homeService.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/service/homeService.js)<br/>
