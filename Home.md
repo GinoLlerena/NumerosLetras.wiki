@@ -40,7 +40,7 @@ Crear la siguiente estructura de directorio en wwwroot:
 
 ### Módulo de Conversión de Números a Letras
 
-Tal como se menciona líneas arriba, se ha hecho un refactoring de dicho modulo tratando de aprovechar las nuevas características implementadas en C# 6, para tal efecto se ha considerado el uso de:
-1. Operadores condicionales que comprueban los Null
-2. Propiedades inicializadas en línea.
-3. Lambda expressions en funciones.
+Tal como se menciona líneas arriba, se ha hecho un refactoring de dicho modulo tratando de aprovechar las nuevas características implementadas en C# 6, para tal efecto se ha considerado el uso de:<br/>
+1. Operadores condicionales que comprueban los Null<br/>
+2. Propiedades inicializadas en línea.<br/>
+3. Lambda expressions en funciones.<br/>
