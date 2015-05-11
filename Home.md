@@ -1,4 +1,4 @@
-# Números a Letras !
+# Números a Letras + Angularjs + WebApi !
 
 ## Objetivos:
 1. Configurar Angularjs
