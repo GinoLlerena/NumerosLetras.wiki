@@ -18,7 +18,7 @@ Es necesario crear una plantilla base [Index.html](https://github.com/GinoLleren
 
 Crear la siguiente estructura de directorio en wwwroot:
 
-+App<br/>
+├── App<br/>
 |   +--[WebApp.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/webApp.js)<br/>
 |   +--[clientRoute.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/clientRoute.js)<br/>
 |----home <br/>
