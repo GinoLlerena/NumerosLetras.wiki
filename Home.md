@@ -15,3 +15,13 @@ Editar el archivo  [bower.json](https://github.com/GinoLlerena/NumerosLetras/blo
 "angular-bootstrap": "0.13.0" <br/>
 
 Es necesario crear una plantilla base [Index.html](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/Index.html), en la cual se hará referencia a las librerías de angular. 
+
+Crear la siguiente estructura de directorio en wwwroot:
+
+App\
+|----[WebApp](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/webApp.js)
+|----[clientRoute](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/clientRoute.js)
+|----home\
+       |----controllers\
+                   |----[homeController.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/controllers/homeController.js)
+
