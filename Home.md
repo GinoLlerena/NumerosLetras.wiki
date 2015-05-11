@@ -1,5 +1,8 @@
 # Números a Letras + Angularjs + WebApi !
 
+## Descripción:
+Éste aplicativo tiene por objetivo aceptar peticiones de traducción de números a letras a través de una aplicación web de una sola página, el modulo de procesamiento debe ser extensible, lo cual se traduce a que debe permitir transformar números a distintos idiomas, la aplicación de una sola página debe estar elaborada en angular y las peticiones atendidas por un modulo webapi bajo el esquema de desarrollo definido en Visual Studio  2015.
+
 ## Objetivos:
 1. Configurar Angularjs
 2. Configurar WebApi
