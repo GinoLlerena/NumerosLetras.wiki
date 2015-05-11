@@ -28,3 +28,11 @@ Crear la siguiente estructura de directorio en wwwroot:
 ........|--[home.html](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/html/home.html)<br/>
 ....|--+service<br/>
 ........|--[homeService.js](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/App/home/service/homeService.js)<br/>
+
+## WebApi
+
+1. Primero es necesario configurar [Startup.cs](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Startup.cs)
+2. Luego se ha definido la clase que sirve de enlace entre el controlador y la aplicación de una sola pagina elaborada con angular, en este caso la [Clase NumberModel](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Models/NumberModel.cs)
+
+
+        
