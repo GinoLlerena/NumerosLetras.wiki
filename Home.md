@@ -14,4 +14,4 @@ Editar el archivo  [bower.json](https://github.com/GinoLlerena/NumerosLetras/blo
 "angular-resource": "1.3.15" <br/>
 "angular-bootstrap": "0.13.0" <br/>
 
-Es necesario crear una plantilla base [Index.html](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/Index.html), en la cual se hará referencia a las librerías externas de angular. 
+Es necesario crear una plantilla base [Index.html](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/wwwroot/Index.html), en la cual se hará referencia a las librerías de angular. 
