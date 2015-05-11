@@ -38,4 +38,9 @@ Crear la siguiente estructura de directorio en wwwroot:
 2. Luego se ha definido la clase que sirve de enlace entre el controlador y la aplicación de una sola pagina elaborada con angular, en este caso la [Clase NumberModel](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Models/NumberModel.cs)
 3. Insertar el Controlador que procesará las peticiones solicitadas definiendo el método post, el cual retornará una el numero enviado en su texto correspondiente, definido en la Clase  [NumberController](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Controllers/NumberController.cs)
 
-        
+### Módulo de Conversión de Números a Letras
+
+Tal como se menciona líneas arriba, se ha hecho un refactoring de dicho modulo tratando de aprovechar las nuevas características implementadas en C# 6, para tal efecto se ha considerado el uso de:
+1. Operadores condicionales que comprueban los Null
+2. Propiedades inicializadas en línea.
+3. Lambda expressions en funciones.
