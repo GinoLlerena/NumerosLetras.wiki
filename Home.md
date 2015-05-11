@@ -36,7 +36,7 @@ Crear la siguiente estructura de directorio en wwwroot:
 
 1. Primero es necesario configurar [Startup.cs](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Startup.cs)
 2. Luego se ha definido la clase que sirve de enlace entre el controlador y la aplicación de una sola pagina elaborada con angular, en este caso la [Clase NumberModel](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Models/NumberModel.cs)
-3. Insertar el Controlador que procesará las peticiones solicitadas definiendo el método post, el cual retornará una el numero enviado en su texto correspondiente, definido en la Clase  [NumberController](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Controllers/NumberController.cs)
+3. Insertar el Controlador que procesará las peticiones solicitadas definiendo el método post, el cual retornará una cadena de texto con la equivalencia en letras del numero enviado, estando definido en la Clase  [NumberController](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/Controllers/NumberController.cs)
 
 ### Módulo de Conversión de Números a Letras
 
