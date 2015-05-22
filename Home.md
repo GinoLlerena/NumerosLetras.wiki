@@ -10,7 +10,7 @@
  
 ### Angularjs
 
-Editar el archivo  [bower.json](https://github.com/GinoLlerena/NumerosLetras/blob/master/WebApp/bower.json) y agregar las siguientes referencias:
+Editar el archivo  [bower.json](https://github.com/GinoLlerena/NumerosLetras/blob/master/src/WebApp/bower.json) y agregar las siguientes referencias:
 
 "angularjs": "1.3.15" <br/>
 "angular-route": "1.3.15" <br/>
